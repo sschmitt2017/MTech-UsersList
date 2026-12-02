@@ -683,6 +683,34 @@
     ],
     "ShowStratusClosePrompt": false
   },
+  "omnie": {
+    "Expiration": "2027-01-01T01:01:01",
+    "Tabs": [
+      "PIPE",
+      "DUCT"
+    ],
+    "Panels": [
+      "MT-PIPE:Help",
+      "MT-PIPE:Export Tools",
+      "MT-PIPE:NWC Tools",
+      "MT-PIPE:Cleanup",
+      "MT-PIPE:View Style",
+      "MT-PIPE:Elevations",
+      "MT-PIPE:Quick Modeling",
+      "MT-PIPE:Spacing",
+      "MT-PIPE:Tagging",
+      "MT-PIPE:Admin",
+      "MT-DUCT:Help",
+      "MT-DUCT:Export Tools",
+      "MT-DUCT:NWC Tools",
+      "MT-DUCT:Cleanup",
+      "MT-DUCT:View Style",
+      "MT-DUCT:Quick Model",
+      "MT-DUCT:Tagging",
+      "MT-DUCT:Admin",
+    ],
+    "ShowStratusClosePrompt": false
+  },
   "Alien": {
     "Expiration": "2027-01-01T01:01:01",
     "Tabs": [
@@ -720,10 +748,14 @@
     "Panels": [
       "MT-PIPE:Help",
       "MT-PIPE:Export Tools",
+      "MT-PIPE:NWC Tools",
       "MT-PIPE:Cleanup",
       "MT-PIPE:View Style",
       "MT-PIPE:Elevations",
+      "MT-PIPE:Quick Modeling",
       "MT-PIPE:Spacing",
+      "MT-PIPE:Tagging",
+      "MT-PIPE:Admin",
       "MT-DUCT:Help",
       "MT-DUCT:Export Tools",
       "MT-DUCT:NWC Tools",
@@ -731,7 +763,7 @@
       "MT-DUCT:View Style",
       "MT-DUCT:Quick Model",
       "MT-DUCT:Tagging",
-      "MT-DUCT:Admin"
+      "MT-DUCT:Admin",
     ],
     "ShowStratusClosePrompt": false
   }
