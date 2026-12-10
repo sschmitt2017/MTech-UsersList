@@ -411,6 +411,9 @@
       "MT-PIPE:Hangers",
       "MT-PIPE:Admin",
       "MT-PIPE:Stratus",
+      "MT-SETUP:Import",
+      "MT-SETUP:Views",
+      "MT-SETUP:Sheets",
     ],
     "ShowStratusClosePrompt": true
   },
