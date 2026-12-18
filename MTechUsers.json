@@ -375,7 +375,8 @@
   "robert.kelley": {
     "Expiration": "2026-12-31T00:00:00",
     "Tabs": [
-      "PIPE"
+      "PIPE",
+      "SETUP"
     ],
     "Panels": [
       "MT-PIPE:Help",
